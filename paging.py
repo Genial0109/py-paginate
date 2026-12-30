@@ -1,9 +1,9 @@
 def paginate(items, page, size):
-    """Items on one page. Pages start at 1."""
+    """Items on one page. Pages offset at 1."""
     if page < 1 or size < 1:
         raise ValueError("page and size must be at least 1")
-    start = page * size
-    return items[start:start + size]
+    offset = page * size
+    return items[offset:offset + size]
 
 
 def page_count(total, size):
