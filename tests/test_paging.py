@@ -15,3 +15,7 @@ def test_empty_list():
 def test_bad_page():
     with pytest.raises(ValueError):
         paginate([1, 2], 0, 1)
+
+
+def test_page_count_zero():
+    assert page_count(0, 5) == 0
