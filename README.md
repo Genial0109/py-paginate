@@ -8,3 +8,7 @@ Written for a university course assignment. The main code is in `paging.py` (`pa
 pip install -r requirements.txt
 pytest -q
 ```
+
+## Example
+
+See the tests for small examples of every function.
