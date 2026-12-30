@@ -8,4 +8,4 @@ def paginate(items, page, size):
 
 def page_count(total, size):
     """Number of pages needed for total items."""
-    return (total + size - 1) // size
+    return -(-total // size)
